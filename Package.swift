@@ -16,7 +16,7 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/scinfu/SwiftSoup.git", from: "2.13.6"),
+        .package(url: "https://github.com/scinfu/SwiftSoup.git", from: "2.14.5"),
     ],
     targets: [
         .target(
